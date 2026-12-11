@@ -1,0 +1,1 @@
+export default function NotFound(){return <main className="legal"><p className="eyebrow">STRATUM MEDIA</p><h1>Страница не найдена</h1><p>Возможно, адрес изменился. Все направления и контакты доступны на главной странице.</p><a className="button button-dark" href="/Me/stratum-media-studio/">На главную</a></main>}

@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /api/
+
+Sitemap: https://rench58.github.io/Me/stratum-media-studio/sitemap.xml
