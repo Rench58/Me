@@ -1,1 +1,2 @@
-export default function NotFound(){return <main className="legal"><p className="eyebrow">STRATUM MEDIA</p><h1>Страница не найдена</h1><p>Возможно, адрес изменился. Все направления и контакты доступны на главной странице.</p><a className="button button-dark" href="/Me/stratum-media-studio/">На главную</a></main>}
+import SiteShell from '@/components/SiteShell';
+export default function NotFound(){return <SiteShell><div className="legal"><div className="section-index">STRATUM MEDIA</div><h1>Страница не найдена</h1><p>Возможно, адрес изменился. Все разделы доступны на главной странице.</p><a href="/Me/stratum-media-studio/">На главную ↗</a></div></SiteShell>}

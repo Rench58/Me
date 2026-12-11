@@ -1,0 +1,6 @@
+:HL["/Me/stratum-media-studio/_next/static/css/709677a665edf7a8.css","style"]
+:HL["/Me/stratum-media-studio/works/itbonch.webp","image"]
+:HL["/Me/stratum-media-studio/works/stratum.webp","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"projects","h":96,"c":"$Q2"}]]
+0:{"b":"7BiUEX8fHiZ_hHcVP8jV7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
