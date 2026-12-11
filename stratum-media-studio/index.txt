@@ -2,7 +2,7 @@
 2:I[6813,[],""]
 3:I[2248,[],""]
 5:"static/chunks/528-950732b372c6f838.js"
-6:"static/chunks/app/page-b872c6cb13961eba.js"
+6:"static/chunks/app/page-46884c1dc40fcd8c.js"
 7:I[5675,["528","$5","974","$6"],"default"]
 8:I[979,[],"OutletBoundary"]
 9:"$Sreact.suspense"
@@ -11,9 +11,9 @@ c:I[979,[],"$b"]
 e:"MetadataBoundary"
 f:I[979,[],"$e"]
 11:I[2978,[],"default",1]
-:HL["/Me/stratum-media-studio/_next/static/css/40a85c50d69a1815.css","style"]
+:HL["/Me/stratum-media-studio/_next/static/css/f89058baed4ea3b2.css","style"]
 4:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$L7",null,{}],null,["$","$L8",null,{"children":["$","$9",null,{"name":"Next.MetadataOutlet","children":"$@a"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Me/stratum-media-studio/_next/static/css/40a85c50d69a1815.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"legal","children":[["$","p",null,{"className":"eyebrow","children":"STRATUM MEDIA"}],["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"children":"Возможно, адрес изменился. Все направления и контакты доступны на главной странице."}],["$","a",null,{"className":"button button-dark","href":"/Me/stratum-media-studio/","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lc",null,{"children":"$Ld"}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$9",null,{"name":"Next.Metadata","children":"$L10"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$11",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"i8qi6mmRyCNpr71cQVWrM"}
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/Me/stratum-media-studio/_next/static/css/f89058baed4ea3b2.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ru","children":["$","body",null,{"children":["$","$L2",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L3",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"className":"legal","children":[["$","p",null,{"className":"eyebrow","children":"STRATUM MEDIA"}],["$","h1",null,{"children":"Страница не найдена"}],["$","p",null,{"children":"Возможно, адрес изменился. Все направления и контакты доступны на главной странице."}],["$","a",null,{"className":"button button-dark","href":"/Me/stratum-media-studio/","children":"На главную"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]}]]}],"p":false,"v":null},"c":"$Q4"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lc",null,{"children":"$Ld"}],["$","$Lf",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$9",null,{"name":"Next.Metadata","children":"$L10"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$11",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"Hm7yBcYnD-Eg6Mi6_Ulcc"}
 d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
 12:I[8682,[],"IconMark"]
 a:null
