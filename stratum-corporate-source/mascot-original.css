@@ -1,2 +1,13 @@
-.logo-art{width:100%;height:100%;overflow:visible}.logo-original{opacity:.75}.logo-ring,.logo-star,.logo-eye{transform-box:fill-box;transform-origin:center;mix-blend-mode:screen}.logo-ring{animation:orbit-breathe 13s ease-in-out infinite alternate}.logo-star{animation:star-breathe 8s ease-in-out infinite alternate}.logo-eye{animation:eye-breathe 6s ease-in-out infinite}.logo-eye-right{animation-delay:2s}
-@keyframes orbit-breathe{to{transform:rotate(3deg) translateY(-3px)}}@keyframes star-breathe{to{transform:translateY(-8px)}}@keyframes eye-breathe{0%,46%,52%,100%{transform:scaleY(1)}49%{transform:scaleY(.75)}}
+/* Original mascot motion from STRATUM V5.1. */
+.logo-art{display:block;width:100%;height:100%;overflow:visible}
+.logo-original{opacity:.58}
+.logo-ring image,.logo-star image,.logo-eye image{mix-blend-mode:screen}
+.logo-ring,.logo-star,.logo-eye{transform-box:fill-box;transform-origin:center;will-change:transform}
+.logo-ring{animation:logoOrbit 22s ease-in-out infinite alternate}
+.logo-star{animation:logoStar 16s ease-in-out infinite alternate}
+.logo-eye-left{animation:eyeLeft 5.8s ease-in-out infinite alternate;transform:translate(var(--eye-x,0px),var(--eye-y,0px))}
+.logo-eye-right{animation:eyeRight 6.4s ease-in-out infinite alternate;transform:translate(var(--eye-x,0px),var(--eye-y,0px))}
+@keyframes logoOrbit{from{transform:translate3d(-2px,1px,18px) rotate(-.7deg)}to{transform:translate3d(2px,-1px,23px) rotate(.7deg)}}
+@keyframes logoStar{from{transform:translate3d(0,-3px,60px) rotate(-.4deg)}to{transform:translate3d(0,3px,66px) rotate(.4deg)}}
+@keyframes eyeLeft{0%,42%,48%,100%{transform:translate(var(--eye-x,0px),var(--eye-y,0px)) scaleY(1)}45%{transform:translate(var(--eye-x,0px),var(--eye-y,0px)) scaleY(.78)}}
+@keyframes eyeRight{0%,63%,69%,100%{transform:translate(var(--eye-x,0px),var(--eye-y,0px)) scaleY(1)}66%{transform:translate(var(--eye-x,0px),var(--eye-y,0px)) scaleY(.78)}}

@@ -1,0 +1,25 @@
+/* STRATUM MOTION v5 — masks never use the legacy .reveal transition. */
+.motion-mask { overflow:hidden; overflow:clip; }
+.motion-mask > .motion-inner { display:block; transform-origin:50% 100%; will-change:transform,opacity,filter; }
+.hero-content h1.motion-mask { padding:.08em .05em .14em 0; margin-left:0; }
+.hero-content .eyebrow.motion-mask { display:flex; overflow:visible; }
+.hero-content .eyebrow .motion-inner { display:block; overflow:hidden; }
+.product-title h3 > .motion-inner { display:flex; width:100%; align-items:baseline; justify-content:space-between; }
+.product-title .feature-chips > .motion-inner { display:flex; flex-wrap:wrap; gap:8px; width:100%; }
+.contact-content h2.motion-mask { padding:.11em 0 .16em; }
+.contact-content h2 .motion-inner > span { display:block; }
+.contact-links > .motion-inner { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.products-head h2.motion-mask { padding:.06em 0 .11em; }
+.motion-visual img { will-change:transform,opacity,filter; }
+/* Visible activity even while the visitor is staying on the first screen. */
+@keyframes stratumBreath { 0%,100%{opacity:.4;transform:scale(.98) rotate(0deg)} 50%{opacity:.86;transform:scale(1.06) rotate(8deg)} }
+.hero-sticky::after { animation:stratumBreath 8.5s ease-in-out infinite; }
+.hero-symbol .orbit-field-a { animation-duration:15s; }
+.hero-symbol .orbit-field-b { animation-duration:19s; }
+@media (max-width:760px){.contact-links > .motion-inner{grid-template-columns:1fr;gap:0}}
+@media (prefers-reduced-motion:reduce) { .hero-sticky::after{animation:none} .motion-inner,.motion-visual img{will-change:auto} }
+/* Preserve component typography/layout when the text gets an animation mask. */
+.hero-rail > .motion-inner { display:flex; justify-content:space-between; width:100%; align-items:flex-start; }
+.hero-rail > .motion-inner > span:last-child { text-align:right; }
+.new-products .product-title h3 > span.motion-inner { display:flex!important; font-size:inherit!important; font-weight:inherit; line-height:inherit; letter-spacing:inherit; justify-content:space-between; align-items:baseline; width:100%; }
+.feature-chips > span.motion-inner { display:flex; padding:0; border:0; border-radius:0; color:inherit; font-size:inherit; letter-spacing:inherit; width:100%; }
